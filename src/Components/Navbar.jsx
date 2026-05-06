@@ -35,6 +35,33 @@ function Navbar() {
           </NavLink>
 
           <NavLink
+            to="/myproperties"
+            className={({ isActive }) =>
+              `${linkClass} ${isActive ? "text-blue-600 font-semibold" : "text-gray-700"}`
+            }
+          >
+            MyProperties
+          </NavLink>
+
+          <NavLink
+            to="/addproperties"
+            className={({ isActive }) =>
+              `${linkClass} ${isActive ? "text-blue-600 font-semibold" : "text-gray-700"}`
+            }
+          >
+            AddProperties
+          </NavLink>
+
+          <NavLink
+            to="/dashboard"
+            className={({ isActive }) =>
+              `${linkClass} ${isActive ? "text-blue-600 font-semibold" : "text-gray-700"}`
+            }
+          >
+            Dashboard
+          </NavLink>
+
+          <NavLink
             to="/login"
             className={({ isActive }) =>
               `${linkClass} ${isActive ? "text-blue-600 font-semibold" : "text-gray-700"}`
